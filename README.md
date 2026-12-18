@@ -1,16 +1,78 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# MoneyBox Frontend
 
-Currently, two official plugins are available:
+React-интерфейс для приложения MoneyBox.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Технологии
 
-## React Compiler
+- React
+- Vite
+- JavaScript
+- Vitest
+- React Testing Library
+- ESLint
+- GitHub Actions
+- GitHub Pages
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Запуск frontend
 
-## Expanding the ESLint configuration
+Установите Node.js 22 или новее.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Установите зависимости:
+
+```bash
+npm ci
+```
+
+Запустите приложение:
+
+```bash
+npm run dev
+```
+
+## Проверки
+
+```bash
+npm run lint
+npm run test:run
+npm run build
+```
+
+Общая проверка:
+
+```bash
+npm run check
+```
+
+## Backend
+
+Backend проекта:
+
+https://github.com/Stonkser7/MoneyBox
+
+Docker image:
+
+`ghcr.io/stonkser7/moneybox:latest`
+
+Для запуска backend необходимо скачать его репозиторий,
+создать `.env` на основе `.env.example`,
+указать пароль базы данных и выполнить:
+
+```bash
+docker compose -f compose.release.yaml pull
+docker compose -f compose.release.yaml up -d
+```
+
+После запуска API доступен по адресу:
+
+`http://localhost:8000`
+
+Документация API:
+
+`http://localhost:8000/docs`
+
+## Публикация
+
+Frontend размещён на GitHub Pages:
+
+https://stonkser7.github.io/MoneyBox-Frontend/

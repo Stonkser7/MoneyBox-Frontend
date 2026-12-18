@@ -1,5 +1,6 @@
 import { useState } from "react";
 
+import GoalsList from "./components/GoalsList";
 import ServerSettings from "./components/ServerSettings";
 
 import {
@@ -54,42 +55,25 @@ function App() {
 
 
             {isConnected ? (
-
-                <main className="connected-page">
-
-                    <section className="connected-card">
-
-                        <div className="success-icon">
-                            ✓
-                        </div>
-
-                        <h1>Сервер подключён!</h1>
-
-                        <p>
-                            Соединение с Moneybox API установлено.
-                        </p>
-
-                        <div className="server-address">
-                            <span>Адрес сервера</span>
-                            <strong>{savedServerUrl}</strong>
-                        </div>
-
-                        <div className="connected-notice">
-                            Подключение работает. На следующем этапе
-                            добавим загрузку и управление копилками.
+                <main className="dashboard-page">
+                    <div className="dashboard-heading">
+                        <div>
+                            <h1>Мои копилки</h1>
+                            <p>
+                                Подключённый сервер: {savedServerUrl}
+                            </p>
                         </div>
 
                         <button
-                            className="change-server-button"
+                            className="dashboard-change-server"
                             onClick={handleChangeServer}
                         >
                             Изменить сервер
                         </button>
+                    </div>
 
-                    </section>
-
+                    <GoalsList />
                 </main>
-
             ) : (
 
                 <ServerSettings
