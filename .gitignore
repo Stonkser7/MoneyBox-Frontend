@@ -1,0 +1,26 @@
+# Зависимости Node.js
+node_modules/
+
+# Результаты сборки
+dist/
+dist-ssr/
+
+# Локальные настройки
+.env
+.env.*
+!.env.example
+
+# Локальные настройки IDE
+.idea/
+.vscode/
+
+# Временные файлы
+*.log
+*.local
+
+# Тестирование
+coverage/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
