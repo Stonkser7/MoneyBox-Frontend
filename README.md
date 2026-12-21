@@ -41,11 +41,6 @@ cd MoneyBox
 Copy-Item .env.example .env
 ```
 
-**Linux/macOS:**
-
-```bash
-cp .env.example .env
-```
 
 Откройте созданный файл `.env` и укажите собственный пароль базы данных в параметре `DB_PASSWORD`.
 
